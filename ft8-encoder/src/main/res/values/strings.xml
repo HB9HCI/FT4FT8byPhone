@@ -1,0 +1,8 @@
+<resources>
+    <string name="ft8_cq_format">CQ %1$s %2$s</string>
+    <string name="ft8_cq_response_format">%1$s %2$s %3$s</string>
+    <string name="ft8_signal_report_format">%1$s %2$s %3$s</string>
+    <string name="ft8_confirmation_format">%1$s %2$s R%3$s</string>
+    <string name="ft8_73_format">%1$s %2$s 73</string>
+    <string name="ft8_message_regex">^[A-Z0-9 +\-/]+$</string>
+</resources>
